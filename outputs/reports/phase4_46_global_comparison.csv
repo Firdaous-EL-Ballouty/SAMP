@@ -1,0 +1,9 @@
+Critère,Isolation Forest,Arbre Décision,Régression Logistique,Cox PH
+Famille,Non-paramétrique,Non-paramétrique,Paramétrique,Semi-paramétrique
+Tâche,Détection anomalie,Classification,Classification,Survie + RUL
+Hypothèses,Aucune,Aucune,Linéarité log-odds,Risques proportionnels
+Censure,Non,Non,Non,Oui
+Interprétabilité,Faible,Élevée,Élevée,Modérée
+Surapprentissage,Faible,Élevé,Faible,Faible
+Métrique principale,F1-Score,F1-Score,F1-Score,C-index
+Score principal,0.4422,0.7229,0.7749,0.6852

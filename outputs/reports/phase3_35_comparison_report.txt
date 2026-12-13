@@ -1,0 +1,222 @@
+================================================================================
+  SAMP : Rapport de comparaison des méthodes FDP
+  Dataset : NASA C-MAPSS FD004
+================================================================================
+
+Variable : sensor_1
+  Méthode recommandée : gmm (LL moyen = 4.22)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : silverman | N_peaks KDE = 3
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_1 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_2
+  Méthode recommandée : mle (LL moyen = 0.18)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 6
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_2 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_3
+  Méthode recommandée : mle (LL moyen = 0.01)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 10
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_3 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_4
+  Méthode recommandée : mle (LL moyen = 0.03)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 8
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_4 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_5
+  Méthode recommandée : gmm (LL moyen = 4.22)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : silverman | N_peaks KDE = 4
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_5 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_6
+  Méthode recommandée : kde (LL moyen = 1.30)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 5
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_6 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_7
+  Méthode recommandée : mle (LL moyen = 0.40)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 10
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_7 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_8
+  Méthode recommandée : mle (LL moyen = 0.41)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 6
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_8 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_9
+  Méthode recommandée : mle (LL moyen = 0.03)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 45
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_9 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_10
+  Méthode recommandée : kde (LL moyen = 5.48)
+  Best loi MLE (AIC)  : lognorm | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 19
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_10 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_11
+  Méthode recommandée : mle (LL moyen = 0.01)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 55
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_11 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_12
+  Méthode recommandée : mle (LL moyen = 0.40)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 13
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_12 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_13
+  Méthode recommandée : mle (LL moyen = 2.02)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 2
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_13 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_14
+  Méthode recommandée : mle (LL moyen = 0.12)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 26
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_14 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_15
+  Méthode recommandée : mle (LL moyen = 0.03)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 5
+  KDE bandwidth       : isj | N_peaks KDE = 60
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_15 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_16
+  Méthode recommandée : kde (LL moyen = 6.81)
+  Best loi MLE (AIC)  : lognorm | KS p-value = 0.0000
+  GMM K*              : 2
+  KDE bandwidth       : silverman | N_peaks KDE = 1
+  → Distribution unimodale.
+  Métier : capteur sensor_16 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_17
+  Méthode recommandée : mle (LL moyen = 0.00)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 41
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_17 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_18
+  Méthode recommandée : gmm (LL moyen = 4.22)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : silverman | N_peaks KDE = 3
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_18 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_19
+  Méthode recommandée : gmm (LL moyen = 5.55)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 2
+  KDE bandwidth       : silverman | N_peaks KDE = 1
+  → Distribution unimodale.
+  Métier : capteur sensor_19 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_20
+  Méthode recommandée : mle (LL moyen = 0.25)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 7
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_20 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : sensor_21
+  Méthode recommandée : mle (LL moyen = 0.25)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 6
+  KDE bandwidth       : isj | N_peaks KDE = 8
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : capteur sensor_21 ; signal de dégradation moteur.
+           Comparer distribution saine vs dégradée (RUL≤30 / RUL>30).
+
+Variable : RUL
+  Méthode recommandée : mle (LL moyen = 0.46)
+  Best loi MLE (AIC)  : beta | KS p-value = 0.0000
+  GMM K*              : 5
+  KDE bandwidth       : isj | N_peaks KDE = 1
+  → Modes multiples détectés : GMM ou KDE recommandé.
+  → K*>3 : structure complexe : KDE ou GMM multi-modal plus adapté.
+  Métier : RUL bimodal (sain RUL>30 vs critique RUL≤30).
+           KDE ou GMM K=2 pour modéliser les deux états.

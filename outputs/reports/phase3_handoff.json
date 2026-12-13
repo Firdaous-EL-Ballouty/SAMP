@@ -1,0 +1,19 @@
+{
+  "decisions_file": "outputs\\reports\\phase3_decisions.csv",
+  "anomalous_sensors": [
+    "sensor_16",
+    "sensor_19"
+  ],
+  "lognormal_sensors": [
+    "sensor_10",
+    "sensor_16"
+  ],
+  "dominant_method": "mle",
+  "gmm_k_dominant": 6,
+  "engineered_features_analyzed": true,
+  "n_variables_analyzed": 22,
+  "kde_best_file": "outputs\\reports\\phase3_34_kde_best.csv",
+  "mle_best_file": "outputs\\reports\\phase3_32_mle_best.csv",
+  "gmm_best_file": "outputs\\reports\\phase3_33_gmm_best.csv",
+  "recommended_file": "outputs\\reports\\phase3_35_recommended_methods.csv"
+}

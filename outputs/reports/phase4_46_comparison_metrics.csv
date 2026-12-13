@@ -1,0 +1,6 @@
+Métrique,Isolation Forest,Arbre de Décision,Régression Logistique
+Precision,0.4343,0.5831,0.6449
+Recall,0.4503,0.951,0.9703
+F1-Score,0.4422,0.7229,0.7749
+FAR,0.0811,0.0941,0.0739
+ROC-AUC,0.8404,0.977,0.9886
